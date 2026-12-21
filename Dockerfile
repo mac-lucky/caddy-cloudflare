@@ -11,9 +11,9 @@ ARG CADDY_VERSION=2.11.9
 # same as gocryptfs-docker's XCRYPTO_VERSION. x/net goes in through its http2
 # package: xcaddy imports what --with names, and the module root has no Go
 # package.
-ARG XTEXT_VERSION=v0.44.0
-ARG GRPC_VERSION=v1.85.0
-ARG XNET_VERSION=v0.64.0
+ARG XTEXT_VERSION=v0.45.0
+ARG GRPC_VERSION=v1.86.0
+ARG XNET_VERSION=v0.65.0
 ARG GO_JOSE_VERSION=v4.1.9
 ARG COMPRESS_VERSION=v1.20.5
 
